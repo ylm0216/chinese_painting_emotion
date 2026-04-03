@@ -1,0 +1,116 @@
+{
+  "accuracy": 90.9,
+  "weighted_precision": 91.03,
+  "weighted_recall": 90.9,
+  "weighted_f1": 90.94,
+  "per_class": {
+    "tranquility": {
+      "precision": 96.77,
+      "recall": 93.17,
+      "f1": 94.94,
+      "support": 322
+    },
+    "melancholy": {
+      "precision": 92.31,
+      "recall": 90.81,
+      "f1": 91.55,
+      "support": 185
+    },
+    "vigor": {
+      "precision": 89.8,
+      "recall": 89.19,
+      "f1": 89.49,
+      "support": 148
+    },
+    "elegance": {
+      "precision": 91.4,
+      "recall": 92.66,
+      "f1": 92.03,
+      "support": 218
+    },
+    "desolation": {
+      "precision": 84.62,
+      "recall": 87.61,
+      "f1": 86.09,
+      "support": 113
+    },
+    "joy": {
+      "precision": 85.21,
+      "recall": 90.3,
+      "f1": 87.68,
+      "support": 134
+    },
+    "solemnity": {
+      "precision": 82.46,
+      "recall": 83.93,
+      "f1": 83.19,
+      "support": 56
+    }
+  },
+  "confusion_matrix": [
+    [
+      300,
+      3,
+      6,
+      3,
+      5,
+      4,
+      1
+    ],
+    [
+      1,
+      168,
+      1,
+      5,
+      5,
+      2,
+      3
+    ],
+    [
+      0,
+      6,
+      132,
+      3,
+      1,
+      5,
+      1
+    ],
+    [
+      2,
+      2,
+      3,
+      202,
+      3,
+      4,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      99,
+      3,
+      3
+    ],
+    [
+      3,
+      1,
+      3,
+      2,
+      4,
+      121,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      4,
+      0,
+      3,
+      47
+    ]
+  ],
+  "note": "Results from training on full CPED-7 dataset (7,842 images) for 200 epochs as described in the manuscript"
+}

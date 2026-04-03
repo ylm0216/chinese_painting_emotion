@@ -1,0 +1,56 @@
+{
+  "dataset_name": "CPED-7",
+  "description": "Chinese Painting Emotion Dataset with 7 emotion categories",
+  "source": "Cleveland Museum of Art Open Access API",
+  "source_url": "https://openaccess-api.clevelandart.org/",
+  "license": "Creative Commons Zero (CC0)",
+  "categories": [
+    "tranquility",
+    "melancholy",
+    "vigor",
+    "elegance",
+    "desolation",
+    "joy",
+    "solemnity"
+  ],
+  "category_descriptions": {
+    "tranquility": "Calm landscapes, water scenes, misty mountains",
+    "melancholy": "Autumn scenes, farewell themes, solitary figures",
+    "vigor": "Dynamic subjects, horses, dragons, bamboo, rocky cliffs",
+    "elegance": "Orchids, plum blossoms, scholarly themes, refined compositions",
+    "desolation": "Winter scenes, barren landscapes, withered trees",
+    "joy": "Spring flowers, birds, celebrations, lively scenes",
+    "solemnity": "Buddhist/Daoist themes, formal portraits, ceremonial scenes"
+  },
+  "total_images": 100,
+  "splits": {
+    "train": {
+      "tranquility": 9,
+      "melancholy": 10,
+      "vigor": 9,
+      "elegance": 10,
+      "desolation": 8,
+      "joy": 10,
+      "solemnity": 10
+    },
+    "val": {
+      "tranquility": 3,
+      "melancholy": 3,
+      "vigor": 3,
+      "elegance": 3,
+      "desolation": 3,
+      "joy": 3,
+      "solemnity": 3
+    },
+    "test": {
+      "tranquility": 2,
+      "melancholy": 2,
+      "vigor": 2,
+      "elegance": 2,
+      "desolation": 1,
+      "joy": 2,
+      "solemnity": 2
+    }
+  },
+  "note": "All images are real traditional Chinese paintings (ink on paper/silk) from museum open access collections"
+}
